@@ -1,4 +1,4 @@
-import React, { useEffect, useState } from "react";
+import React from "react";
 import "./ProductShowcase.css";
 
 const chatbotScreenshot = "/chatboat/aichatboat.png";
@@ -35,12 +35,6 @@ const icons = {
       <path d="M7 3v4M17 3v4M3 10h18" />
     </>
   ),
-  play: (
-    <>
-      <circle cx="12" cy="12" r="9" />
-      <path d="m10 8 6 4-6 4V8Z" />
-    </>
-  ),
   target: (
     <>
       <circle cx="12" cy="12" r="9" />
@@ -48,13 +42,6 @@ const icons = {
       <circle cx="12" cy="12" r="1" />
     </>
   ),
-  zoom: (
-    <>
-      <circle cx="10.5" cy="10.5" r="6.5" />
-      <path d="m16 16 5 5M10.5 8v5m-2.5-2.5h5" />
-    </>
-  ),
-  close: <path d="M5 5 19 19M19 5 5 19" />,
   layers: (
     <>
       <path d="m12 2 9 5-9 5-9-5 9-5Zm-9 10 9 5 9-5m-18 5 9 5 9-5" />
@@ -105,29 +92,11 @@ const steps = [
  * Props:
  * - onBookDemo?: callback for your booking modal
  * - demoHref?: booking/contact URL, defaults to the phone number
- * - videoUrl?: URL to a real product video; if omitted second button opens screenshots
  */
 export default function ProductShowcase({
   onBookDemo,
   demoHref = "tel:+16048340062",
-  videoUrl,
 }) {
-  const [selectedImage, setSelectedImage] = useState(null);
-
-  useEffect(() => {
-    if (!selectedImage) return undefined;
-    function onKeyDown(event) {
-      if (event.key === "Escape") setSelectedImage(null);
-    }
-    document.addEventListener("keydown", onKeyDown);
-    const oldOverflow = document.body.style.overflow;
-    document.body.style.overflow = "hidden";
-    return () => {
-      document.removeEventListener("keydown", onKeyDown);
-      document.body.style.overflow = oldOverflow;
-    };
-  }, [selectedImage]);
-
   return (
     <section
       className="sts-showcase"
@@ -156,28 +125,15 @@ export default function ProductShowcase({
             className="sts-visuals"
             aria-label="Screenshots of Shabdd TripMate and the support agent dashboard"
           >
-            <button
-              type="button"
-              className="sts-chat-preview sts-image-button"
-              onClick={() => setSelectedImage("chatbot")}
-              aria-label="Enlarge chatbot screenshot"
-            >
+            <div className="sts-chat-preview">
               <img
                 src={chatbotScreenshot}
                 alt="Shabdd TripMate chatbot showing greeting, trip options and a connect-to-support button"
                 loading="lazy"
                 decoding="async"
               />
-              <span className="sts-zoom">
-                <Icon name="zoom" size={16} /> View
-              </span>
-            </button>
-            <button
-              type="button"
-              className="sts-laptop sts-image-button"
-              onClick={() => setSelectedImage("dashboard")}
-              aria-label="Enlarge support agent dashboard screenshot"
-            >
+            </div>
+            <div className="sts-laptop">
               <div className="sts-laptop-screen">
                 <img
                   src={dashboardScreenshot}
@@ -187,10 +143,7 @@ export default function ProductShowcase({
                 />
               </div>
               <div className="sts-laptop-base" aria-hidden="true" />
-              <span className="sts-zoom">
-                <Icon name="zoom" size={16} /> View
-              </span>
-            </button>
+            </div>
           </div>
 
         </div>
@@ -251,64 +204,9 @@ export default function ProductShowcase({
                 <Icon name="calendar" size={20} /> Book a Demo
               </a>
             )}
-            {videoUrl ? (
-              <a
-                className="sts-button sts-button-secondary"
-                href={videoUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <Icon name="play" size={20} /> Watch Video
-              </a>
-            ) : (
-              <button
-                type="button"
-                className="sts-button sts-button-secondary"
-                onClick={() => setSelectedImage("chatbot")}
-              >
-                <Icon name="zoom" size={20} /> View Screenshots
-              </button>
-            )}
           </div>
         </div>
       </div>
-
-      {selectedImage && (
-        <div
-          className="sts-lightbox"
-          role="presentation"
-          onClick={() => setSelectedImage(null)}
-        >
-          <div
-            role="dialog"
-            aria-modal="true"
-            aria-label={`${selectedImage === "chatbot" ? "Chatbot" : "Agent dashboard"} screenshot`}
-            className="sts-lightbox-dialog"
-            onClick={(e) => e.stopPropagation()}
-          >
-            <button
-              type="button"
-              className="sts-lightbox-close"
-              onClick={() => setSelectedImage(null)}
-              aria-label="Close screenshot"
-            >
-              <Icon name="close" size={23} />
-            </button>
-            <img
-              src={
-                selectedImage === "chatbot"
-                  ? chatbotScreenshot
-                  : dashboardScreenshot
-              }
-              alt={
-                selectedImage === "chatbot"
-                  ? "Full-size Shabdd TripMate chatbot screenshot"
-                  : "Full-size support agent dashboard screenshot"
-              }
-            />
-          </div>
-        </div>
-      )}
     </section>
   );
 }
