@@ -87,7 +87,8 @@
 .ai-primary {
     background: var(--red);
     color: white;
-    box-shadow: 0 10px 20px #ed1c2430
+    box-shadow: 0 10px 20px #ed1c2430;
+    margin-top:20px;
 }
 
 .ai-primary:hover {
