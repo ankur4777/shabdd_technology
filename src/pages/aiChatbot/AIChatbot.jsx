@@ -1,0 +1,54 @@
+import React from 'react';
+import { Link } from 'react-router-dom';
+import {
+  ArrowRight, Bot, Check, ChevronRight, Code2, Headphones,
+  LineChart, MessageCircle, Network, Palette, Settings2, ShieldCheck,
+  ShoppingCart, GraduationCap, HeartPulse, Building2,
+  Truck, Landmark, Plane
+} from 'lucide-react';
+import './AIChatbot.css';
+
+const features = [
+  { icon: Bot, title: 'AI Chatbot', text: 'Instant, accurate answers to customer inquiries 24/7.' },
+  { icon: Headphones, title: 'Live Chat Support', text: 'Connect with customers in real time through human agents.' },
+  { icon: Network, title: 'Lead Generation', text: 'Collect and manage qualified leads automatically.' },
+  { icon: Code2, title: 'Custom Chat Flows', text: 'Create personalized conversation flows for your business needs.' },
+  { icon: MessageCircle, title: 'Knowledge Base (RAG)', text: 'Train the chatbot with your website data, documents and FAQs.' },
+  { icon: Palette, title: 'Custom Branding', text: 'Match the chatbot with your brand name, colors and messages.' },
+];
+
+const industries = [
+  [ShoppingCart, 'E-Commerce'], [Plane, 'Travel & Tourism'], [GraduationCap, 'Education'],
+  [HeartPulse, 'Healthcare'], [Building2, 'Real Estate'], [Truck, 'Logistics'],
+  [Landmark, 'Finance'], [LayersIcon, 'And More'],
+];
+
+function LayersIcon(props) { return <ShieldCheck {...props} />; }
+
+function Robot() {
+  return <div className="chatbot-robot" aria-hidden="true">
+    <span className="robot-antenna" /><span className="robot-ear robot-ear-left" /><span className="robot-ear robot-ear-right" />
+    <div className="robot-head"><div className="robot-face"><i /><i /></div><span className="robot-smile" /></div>
+    <div className="robot-body"><span className="robot-logo">S</span></div>
+    <span className="robot-arm robot-arm-left" /><span className="robot-arm robot-arm-right" />
+  </div>;
+}
+
+function ChatPreview() {
+  return <img className="chat-preview-image" src="/chatboat/chatbot-high-quality.png" alt="Shabdd AI Assistant chat preview" />;
+}
+
+export default function AIChatbot() {
+  const scrollToFeatures = () => document.getElementById('ai-features')?.scrollIntoView({ behavior: 'smooth' });
+  return <main className="ai-page">
+    <section className="ai-hero ai-shell">
+      <div className="ai-hero-copy"><span className="ai-kicker">AI CHATBOT + LIVE CHAT</span><h1>Turn Customer<br />Questions into <em>Business Growth</em></h1><p>A powerful AI chatbot with real-time live chat to automate support, capture leads, and build stronger customer relationships.</p><div className="ai-actions"><a href="#demo" className="ai-primary">Book a Demo <ArrowRight size={18} /></a><button className="ai-secondary" onClick={scrollToFeatures}>Try Live Chat <MessageCircle size={18} /></button></div><div className="ai-checks"><span><Check /> 24/7 Support</span><span><Check /> Lead Generation</span><span><Check /> Easy Integration</span></div></div>
+      <div className="ai-hero-visual"><div className="hero-orb" /><Robot /><ChatPreview /></div>
+    </section>
+    <section className="ai-benefits ai-shell"><span><Bot /><b>24/7</b><small>AI Assistance</small></span><span><Headphones /><b>Real-Time</b><small>Live Chat</small></span><span><Network /><b>Higher</b><small>Lead Conversion</small></span><span><LineChart /><b>Better</b><small>Customer Experience</small></span></section>
+    <section id="ai-features" className="ai-section ai-shell"><span className="ai-kicker">OUR FEATURES</span><h2>A Complete <em>Customer Engagement Solution</em></h2><p className="section-lead">Everything you need to automate support, manage conversations, and grow your business.</p><div className="feature-grid">{features.map(({ icon: Icon, title, text }) => <article className="feature-card" key={title}><Icon /><div><h3>{title}</h3><p>{text}</p></div></article>)}</div></section>
+    <section className="ai-process"><div className="ai-shell process-inner"><div><span className="ai-kicker">HOW IT WORKS</span><h2>Get Started in <em>3 Simple Steps</em></h2><div className="steps"><div><span><Settings2 /></span><b>1. Configure</b><p>Set up your chatbot, flows and business details.</p></div><ChevronRight className="step-arrow" /><div><span><Code2 /></span><b>2. Integrate</b><p>Add it to your website with a simple script.</p></div><ChevronRight className="step-arrow" /><div><span><MessageCircle /></span><b>3. Engage</b><p>Start helping customers, generating leads and growing your business.</p></div></div></div><img src="/chatboat/dashboardhd.webp" alt="Shabdd AI support dashboard" /></div></section>
+    <section className="ai-section ai-shell industry-section"><span className="ai-kicker">BUILT FOR EVERY INDUSTRY</span><h2>Works for <em>Businesses of All Types</em></h2><div className="industry-grid">{industries.map(([Icon, label]) => <div key={label}><Icon /><span>{label}</span></div>)}</div></section>
+    <section id="demo" className="ai-cta"><div className="ai-shell"><h2>Ready to <em>Transform Your Customer Support?</em></h2><p>Automate, engage and grow with our AI Chatbot &amp; Live Chat solution.</p><Link to="/contact" className="ai-primary">Request a Free Demo <ArrowRight size={18} /></Link></div></section>
+  </main>;
+}
