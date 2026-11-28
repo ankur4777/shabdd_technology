@@ -12,6 +12,7 @@ const services = [
   { label: 'META ADS', path: '/services/meta-ads' },
   { label: 'GRAPHIC DESIGNING', path: '/services/graphic-designing' },
   { label: 'YOUTUBE ADS', path: '/services/youtube-ads' },
+  { label: "AI CHATBOT", path: ""}
 ];
 
 function NavCenter({ isOpen = false, onNavigate }) {
