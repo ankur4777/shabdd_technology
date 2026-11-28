@@ -1832,7 +1832,7 @@
 
     .portal-card-copy strong,
     .portal-card-featured .portal-card-copy strong {
-        font-size: 21px;
+        font-size: 15px;
         line-height: 1.05;
         white-space: nowrap
     }
@@ -1868,3 +1868,4 @@
         display: none
     }
 }
+@media(max-width:600px){.portal-card-featured{border:1px solid #f0e9ea;background:linear-gradient(100deg,#fff 12%,#fff8fa 100%);box-shadow:0 8px 19px #ed1c241d}.portal-card-featured:after{background:#ffe3e7}.portal-card-featured .portal-icon{background:linear-gradient(145deg,#fff,#ffe9eb);color:var(--red)}.portal-card-featured .portal-arrow{background:#ffe1e5;color:var(--red)}}
