@@ -68,8 +68,7 @@
     flex-wrap: wrap
 }
 
-.ai-primary,
-.ai-secondary {
+.ai-primary {
     display: inline-flex;
     align-items: center;
     justify-content: center;
@@ -89,11 +88,6 @@
     background: var(--red);
     color: white;
     box-shadow: 0 10px 20px #ed1c2430
-}
-
-.ai-secondary {
-    background: #fff;
-    color: var(--red)
 }
 
 .ai-primary:hover {
@@ -1179,19 +1173,6 @@
     color: #fff
 }
 
-.popular-badge {
-    position: absolute;
-    top: 28px;
-    right: 28px;
-    padding: 9px 16px;
-    border-radius: 999px;
-    background: #ffdce0;
-    color: #d5141e;
-    font-size: 13px;
-    font-weight: 800;
-    z-index: 2
-}
-
 @media(max-width:900px) {
     .portal-section {
         padding: 55px 0 70px
@@ -1312,13 +1293,6 @@
 
 .portal-arrow svg {
     width: 22px
-}
-
-.popular-badge {
-    top: 20px;
-    right: 20px;
-    padding: 7px 11px;
-    font-size: 10px
 }
 
 .portal-heading h2 {
@@ -1502,13 +1476,6 @@
 
     .portal-arrow svg {
         width: 28px
-    }
-
-    .popular-badge {
-        top: 29px;
-        right: 22px;
-        padding: 9px 14px;
-        font-size: 12px
     }
 
     .portal-card-featured .portal-card-copy {
