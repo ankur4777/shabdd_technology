@@ -1377,5 +1377,426 @@
         font-size: 12px
     }
 }
-.portal-section:before,.portal-section:after{opacity:.3}
-@media(max-width:600px){.portal-section{padding:34px 0 76px;background:radial-gradient(circle at 50% 38%,#fff 0,#fff 54%,#fff8fa 100%)}.portal-brand{width:205px;max-height:none;margin:0 auto 28px}.portal-kicker{width:min(88%,330px);justify-content:center;padding:13px 12px;font-size:16px;letter-spacing:.01em}.portal-kicker svg{width:25px;height:25px}.portal-heading h2{max-width:350px;margin:31px auto 20px;font-size:clamp(42px,12vw,56px);line-height:.94;letter-spacing:-.05em}.portal-heading h2 em{display:block}.portal-heading p{max-width:340px;margin:0 auto;font-size:17px;line-height:1.42;padding:0 8px}.portal-grid{width:100%;margin-top:46px;padding:0 18px;gap:28px}.portal-card,.portal-card-featured{min-height:248px;padding:27px 22px;display:grid;grid-template-columns:86px minmax(0,1fr) 48px;grid-template-rows:auto 1fr;align-items:start;column-gap:14px;border-radius:28px;transform:none}.portal-icon{grid-column:1;grid-row:1;width:76px;height:76px;flex-basis:76px;border-radius:20px}.portal-icon svg{width:42px;height:42px}.portal-card-copy{grid-column:2;grid-row:1 / span 2;align-self:start;padding-top:4px;gap:13px}.portal-card-copy strong{font-size:28px;line-height:1.05;white-space:nowrap}.portal-card-copy strong:after{content:'';display:block;width:92px;height:3px;margin-top:13px;background:var(--red)}.portal-card-copy small{font-size:17px;line-height:1.4;max-width:none}.portal-arrow{grid-column:3;grid-row:2;position:static;width:50px;height:50px;align-self:end}.portal-arrow svg{width:28px}.popular-badge{top:29px;right:22px;padding:9px 14px;font-size:12px}.portal-card-featured .portal-card-copy{padding-top:4px}.portal-card-featured .portal-card-copy strong{font-size:28px}.portal-section:before,.portal-section:after{width:280px;height:140px}.portal-section:before{left:-160px;top:-55px}.portal-section:after{right:-160px;bottom:-55px}}
+
+.portal-section:before,
+.portal-section:after {
+    opacity: .3
+}
+
+@media(max-width:600px) {
+    .portal-section {
+        padding: 34px 0 76px;
+        background: radial-gradient(circle at 50% 38%, #fff 0, #fff 54%, #fff8fa 100%)
+    }
+
+    .portal-brand {
+        width: 205px;
+        max-height: none;
+        margin: 0 auto 28px
+    }
+
+    .portal-kicker {
+        width: min(88%, 330px);
+        justify-content: center;
+        padding: 13px 12px;
+        font-size: 16px;
+        letter-spacing: .01em
+    }
+
+    .portal-kicker svg {
+        width: 25px;
+        height: 25px
+    }
+
+    .portal-heading h2 {
+        max-width: 350px;
+        margin: 31px auto 20px;
+        font-size: clamp(42px, 12vw, 56px);
+        line-height: .94;
+        letter-spacing: -.05em
+    }
+
+    .portal-heading h2 em {
+        display: block
+    }
+
+    .portal-heading p {
+        max-width: 340px;
+        margin: 0 auto;
+        font-size: 17px;
+        line-height: 1.42;
+        padding: 0 8px
+    }
+
+    .portal-grid {
+        width: 100%;
+        margin-top: 46px;
+        padding: 0 18px;
+        gap: 28px
+    }
+
+    .portal-card,
+    .portal-card-featured {
+        min-height: 248px;
+        padding: 27px 22px;
+        display: grid;
+        grid-template-columns: 86px minmax(0, 1fr) 48px;
+        grid-template-rows: auto 1fr;
+        align-items: start;
+        column-gap: 14px;
+        border-radius: 28px;
+        transform: none
+    }
+
+    .portal-icon {
+        grid-column: 1;
+        grid-row: 1;
+        width: 76px;
+        height: 76px;
+        flex-basis: 76px;
+        border-radius: 20px
+    }
+
+    .portal-icon svg {
+        width: 42px;
+        height: 42px
+    }
+
+    .portal-card-copy {
+        grid-column: 2;
+        grid-row: 1 / span 2;
+        align-self: start;
+        padding-top: 4px;
+        gap: 13px
+    }
+
+    .portal-card-copy strong {
+        font-size: 28px;
+        line-height: 1.05;
+        white-space: nowrap
+    }
+
+    .portal-card-copy strong:after {
+        content: '';
+        display: block;
+        width: 92px;
+        height: 3px;
+        margin-top: 13px;
+        background: var(--red)
+    }
+
+    .portal-card-copy small {
+        font-size: 17px;
+        line-height: 1.4;
+        max-width: none
+    }
+
+    .portal-arrow {
+        grid-column: 3;
+        grid-row: 2;
+        position: static;
+        width: 50px;
+        height: 50px;
+        align-self: end
+    }
+
+    .portal-arrow svg {
+        width: 28px
+    }
+
+    .popular-badge {
+        top: 29px;
+        right: 22px;
+        padding: 9px 14px;
+        font-size: 12px
+    }
+
+    .portal-card-featured .portal-card-copy {
+        padding-top: 4px
+    }
+
+    .portal-card-featured .portal-card-copy strong {
+        font-size: 28px
+    }
+
+    .portal-section:before,
+    .portal-section:after {
+        width: 280px;
+        height: 140px
+    }
+
+    .portal-section:before {
+        left: -160px;
+        top: -55px
+    }
+
+    .portal-section:after {
+        right: -160px;
+        bottom: -55px
+    }
+}
+
+.ai-hero-visual {
+    overflow: visible
+}
+
+@media(max-width:600px) {
+    .ai-hero-visual {
+        overflow: hidden;
+        min-height: 350px
+    }
+
+    .chatbot-robot {
+        left: -10px;
+        top: 145px;
+        z-index: 2;
+        transform: scale(.58) rotate(-4deg);
+        transform-origin: top left
+    }
+
+    .chat-preview-image {
+        right: 0;
+        top: 18px;
+        width: 235px;
+        z-index: 4
+    }
+
+    .hero-orb {
+        right: 48%;
+        width: 300px;
+        height: 300px
+    }
+}
+
+.ai-hero-visual {
+    margin-top: -8px
+}
+
+@media(max-width:600px) {
+    .ai-hero-visual {
+        min-height: 305px;
+        margin-top: -35px
+    }
+
+    .hero-orb {
+        top: 8px;
+        width: 315px;
+        height: 300px
+    }
+
+    .chat-preview-image {
+        top: 0;
+        width: 235px
+    }
+
+    .chatbot-robot {
+        top: 92px
+    }
+}
+
+@keyframes aiRobotFloat {
+
+    0%,
+    100% {
+        transform: translateY(0) rotate(-1deg)
+    }
+
+    50% {
+        transform: translateY(-10px) rotate(1deg)
+    }
+}
+
+@keyframes aiRobotBlink {
+
+    0%,
+    44%,
+    48%,
+    100% {
+        transform: scaleY(1)
+    }
+
+    46% {
+        transform: scaleY(.12)
+    }
+}
+
+.robot-motion {
+    animation: aiRobotFloat 3.8s ease-in-out infinite;
+    transform-origin: 50% 100%
+}
+
+.robot-face i {
+    transform-origin: center;
+    animation: aiRobotBlink 5s ease-in-out infinite
+}
+
+.robot-face i:nth-child(2) {
+    animation-delay: .08s
+}
+
+.robot-antenna:before {
+    animation: aiRobotPulse 1.8s ease-in-out infinite
+}
+
+@keyframes aiRobotPulse {
+
+    0%,
+    100% {
+        box-shadow: 0 0 0 0 #ed1c2440
+    }
+
+    50% {
+        box-shadow: 0 0 0 7px #ed1c2400
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+
+    .robot-motion,
+    .robot-face i,
+    .robot-antenna:before {
+        animation: none
+    }
+}
+
+@keyframes aiRobotWaveLeft {
+
+    0%,
+    68%,
+    100% {
+        transform: rotate(42deg)
+    }
+
+    78% {
+        transform: rotate(25deg)
+    }
+
+    86% {
+        transform: rotate(48deg)
+    }
+}
+
+@keyframes aiRobotWaveRight {
+
+    0%,
+    100% {
+        transform: rotate(-38deg)
+    }
+
+    50% {
+        transform: rotate(-45deg)
+    }
+
+    75% {
+        transform: rotate(-32deg)
+    }
+}
+
+@keyframes aiRobotHead {
+
+    0%,
+    100% {
+        transform: translateY(0) rotate(0)
+    }
+
+    50% {
+        transform: translateY(-3px) rotate(2deg)
+    }
+}
+
+@keyframes aiRobotBody {
+
+    0%,
+    100% {
+        transform: scale(1)
+    }
+
+    50% {
+        transform: scale(1.025, .985)
+    }
+}
+
+@keyframes aiRobotEar {
+
+    0%,
+    100% {
+        transform: scaleY(1)
+    }
+
+    50% {
+        transform: scaleY(1.12)
+    }
+}
+
+@keyframes aiRobotSmile {
+
+    0%,
+    100% {
+        width: 29px;
+        border-bottom-color: #fff
+    }
+
+    50% {
+        width: 37px;
+        border-bottom-color: #fefefe
+    }
+}
+
+@keyframes aiRobotLogo {
+
+    0%,
+    100% {
+        text-shadow: 0 0 0 transparent
+    }
+
+    50% {
+        text-shadow: 0 0 12px #ed1c2466
+    }
+}
+
+.robot-arm-left {
+    animation: aiRobotWaveLeft 3.4s ease-in-out infinite;
+    transform-origin: 100% 50%
+}
+
+.robot-arm-right {
+    animation: aiRobotWaveRight 3.8s ease-in-out infinite;
+    transform-origin: 0 50%
+}
+
+.robot-head {
+    animation: aiRobotHead 3.1s ease-in-out infinite
+}
+
+.robot-body {
+    animation: aiRobotBody 2.8s ease-in-out infinite
+}
+
+.robot-ear {
+    animation: aiRobotEar 2.2s ease-in-out infinite
+}
+
+.robot-ear-right {
+    animation-delay: .25s
+}
+
+.robot-smile {
+    animation: aiRobotSmile 2.4s ease-in-out infinite
+}
+
+.robot-logo {
+    animation: aiRobotLogo 2.6s ease-in-out infinite
+}
+
+@media(prefers-reduced-motion:reduce) {
+
+    .robot-arm-left,
+    .robot-arm-right,
+    .robot-head,
+    .robot-body,
+    .robot-ear,
+    .robot-smile,
+    .robot-logo {
+        animation: none
+    }
+}

@@ -33,10 +33,11 @@ function LayersIcon(props) { return <ShieldCheck {...props} />; }
 
 function Robot() {
   return <div className="chatbot-robot" aria-hidden="true">
-    <span className="robot-antenna" /><span className="robot-ear robot-ear-left" /><span className="robot-ear robot-ear-right" />
-    <div className="robot-head"><div className="robot-face"><i /><i /></div><span className="robot-smile" /></div>
-    <div className="robot-body"><span className="robot-logo">S</span></div>
-    <span className="robot-arm robot-arm-left" /><span className="robot-arm robot-arm-right" />
+    <div className="robot-motion"><span className="robot-antenna" /><span className="robot-ear robot-ear-left" /><span className="robot-ear robot-ear-right" />
+      <div className="robot-head"><div className="robot-face"><i /><i /></div><span className="robot-smile" /></div>
+      <div className="robot-body"><span className="robot-logo">S</span></div>
+      <span className="robot-arm robot-arm-left" /><span className="robot-arm robot-arm-right" />
+    </div>
   </div>;
 }
 
