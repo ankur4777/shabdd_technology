@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import {
   ArrowRight, Bot, Check, ChevronRight, Code2, Headphones,
   LineChart, MessageCircle, Network, Palette, Settings2, ShieldCheck,
-  ShoppingCart, GraduationCap, HeartPulse, Building2,
+  ShoppingCart, GraduationCap, HeartPulse, Building2, UsersRound,
   Truck, Landmark, Plane
 } from 'lucide-react';
 import './AIChatbot.css';
@@ -24,9 +24,9 @@ const industries = [
 ];
 
 const portalCards = [
-  { icon: ShieldCheck, title: 'Admin Login', text: 'Manage your complete chatbot platform, settings and workspace.', url: 'https://chatbot.shabddtechnology.in/admin/login' },
-  { icon: Bot, title: 'Client Login', text: 'Access your client workspace, websites, leads and conversations.', url: 'https://chatbot.shabddtechnology.in/client/login' },
-  { icon: Headphones, title: 'Agent Login', text: 'Open your live inbox and respond to customer conversations.', url: 'https://chatbot.shabddtechnology.in/agent/login' },
+  { icon: ShieldCheck, title: 'Admin Login', text: 'Manage chatbots, agents, users, settings, and performance.', url: 'https://chatbot.shabddtechnology.in/admin/login' },
+  { icon: UsersRound, title: 'Client Login', text: 'Access your chatbot, chats, leads, reports, and integrations.', url: 'https://chatbot.shabddtechnology.in/client/login' },
+  { icon: Headphones, title: 'Agent Login', text: 'Handle live chats, support queries, and customer conversations.', url: 'https://chatbot.shabddtechnology.in/agent/login' },
 ];
 
 function LayersIcon(props) { return <ShieldCheck {...props} />; }

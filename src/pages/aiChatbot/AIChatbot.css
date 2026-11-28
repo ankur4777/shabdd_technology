@@ -512,7 +512,7 @@
 }
 
 .feature-card h3 {
-    font-size: 16px;
+    font-size: 20px;
     margin: 0 0 4px
 }
 
@@ -1798,5 +1798,106 @@
     .robot-smile,
     .robot-logo {
         animation: none
+    }
+}
+
+.portal-card-copy strong {
+    font-family: Manrope, Arial, sans-serif !important
+}
+
+.portal-card-copy small {
+    font-family: Manrope, Arial, sans-serif !important
+}
+
+@media(max-width:600px) {
+    .portal-grid {
+        gap: 13px
+    }
+
+    .portal-card,
+    .portal-card-featured {
+        min-height: 116px;
+        padding: 15px 14px;
+        grid-template-columns: 68px minmax(0, 1fr) 42px;
+        grid-template-rows: 1fr;
+        align-items: center;
+        column-gap: 13px;
+        border-radius: 22px;
+        background: linear-gradient(100deg, #fff 12%, #fff8fa 100%);
+        box-shadow: 0 8px 19px #ed1c241d
+    }
+
+    .portal-card-featured {
+        border: 1px solid #ffd1d5;
+        box-shadow: 0 8px 20px #ed1c2428;
+        transform: none
+    }
+
+    .portal-icon {
+        grid-column: 1;
+        grid-row: 1;
+        width: 62px;
+        height: 62px;
+        flex-basis: 62px;
+        border-radius: 17px;
+        background: linear-gradient(145deg, #fff, #ffe9eb);
+        box-shadow: 0 7px 15px #ed1c2428
+    }
+
+    .portal-card-featured .portal-icon {
+        background: linear-gradient(145deg, #fff, #ffe9eb);
+        color: var(--red)
+    }
+
+    .portal-icon svg {
+        width: 36px;
+        height: 36px;
+        stroke-width: 2.6
+    }
+
+    .portal-card-copy {
+        grid-column: 2;
+        grid-row: 1;
+        align-self: center;
+        padding: 0;
+        gap: 5px
+    }
+
+    .portal-card-copy strong,
+    .portal-card-featured .portal-card-copy strong {
+        font-size: 21px;
+        line-height: 1.05;
+        white-space: nowrap
+    }
+
+    .portal-card-copy small {
+        font-size: 13px;
+        line-height: 1.25;
+        max-width: none
+    }
+
+    .portal-arrow {
+        grid-column: 3;
+        grid-row: 1;
+        position: static;
+        width: 42px;
+        height: 42px;
+        background: #ffe1e5;
+        color: var(--red);
+        box-shadow: 0 5px 13px #ed1c2430
+    }
+
+    .portal-card-featured .portal-arrow {
+        background: #ffe1e5;
+        color: var(--red)
+    }
+    
+
+    .portal-arrow svg {
+        width: 24px
+    }
+
+    .portal-card-copy strong:after {
+        display: none
     }
 }
