@@ -23,6 +23,12 @@ const industries = [
   [Landmark, 'Finance'], [LayersIcon, 'And More'],
 ];
 
+const portalCards = [
+  { icon: ShieldCheck, title: 'Admin Login', text: 'Manage your complete chatbot platform, settings and workspace.', url: 'https://chatbot.shabddtechnology.in/admin/login' },
+  { icon: Bot, title: 'Client Login', text: 'Access your client workspace, websites, leads and conversations.', url: 'https://chatbot.shabddtechnology.in/client/login' },
+  { icon: Headphones, title: 'Agent Login', text: 'Open your live inbox and respond to customer conversations.', url: 'https://chatbot.shabddtechnology.in/agent/login' },
+];
+
 function LayersIcon(props) { return <ShieldCheck {...props} />; }
 
 function Robot() {
@@ -46,6 +52,7 @@ export default function AIChatbot() {
       <div className="ai-hero-visual"><div className="hero-orb" /><Robot /><ChatPreview /></div>
     </section>
     <section className="ai-benefits ai-shell"><span><Bot /><b>24/7</b><small>AI Assistance</small></span><span><Headphones /><b>Real-Time</b><small>Live Chat</small></span><span><Network /><b>Higher</b><small>Lead Conversion</small></span><span><LineChart /><b>Better</b><small>Customer Experience</small></span></section>
+    <section className="portal-section ai-shell"><span className="ai-kicker">ACCESS YOUR WORKSPACE</span><h2>Choose your <em>login portal</em></h2><p className="section-lead">Use the portal that matches your role and get started with Shabdd AI.</p><div className="portal-grid">{portalCards.map(({ icon: Icon, title, text, url }) => <a className="portal-card" href={url} target="_blank" rel="noreferrer" key={title}><span className="portal-icon"><Icon /></span><span className="portal-card-copy"><strong>{title}</strong><small>{text}</small></span><ArrowRight className="portal-arrow" /></a>)}</div></section>
     <section id="ai-features" className="ai-section ai-shell"><span className="ai-kicker">OUR FEATURES</span><h2>A Complete <em>Customer Engagement Solution</em></h2><p className="section-lead">Everything you need to automate support, manage conversations, and grow your business.</p><div className="feature-grid">{features.map(({ icon: Icon, title, text }) => <article className="feature-card" key={title}><Icon /><div><h3>{title}</h3><p>{text}</p></div></article>)}</div></section>
     <section className="ai-workspace-showcase ai-shell"><div className="showcase-copy"><span className="ai-kicker">CLIENT WORKSPACE</span><h2>Everything your team needs, <em>in one place.</em></h2><p>Manage conversations, chatbot flows, leads, visitors and connected websites from a single AI workspace.</p><div className="showcase-points"><span><Check /> Track conversations and leads</span><span><Check /> Manage chatbot flows visually</span><span><Check /> Monitor live chat activity</span></div></div><div className="showcase-frame"><img src="/chatboat/admin-workspace-overview.png" alt="Shabdd AI Client Workspace overview" /></div></section>
     <section className="ai-login-showcase"><div className="ai-shell login-showcase-inner"><div className="showcase-frame"><img src="/chatboat/admin-login-portal.png" alt="Shabdd AI Client Portal sign in screen" /></div><div className="showcase-copy"><span className="ai-kicker">SECURE CLIENT PORTAL</span><h2>Start every conversation from a <em>secure workspace.</em></h2><p>Give your clients a simple, professional login experience before they access their chatbot dashboard.</p><Link to="/contact" className="ai-primary">Create Your Workspace <ArrowRight size={18} /></Link></div></div></section>
