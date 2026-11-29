@@ -10,7 +10,7 @@
 }
 
 .ai-shell {
-    width: min(1160px, calc(100% - 64px));
+    width: min(1440px, calc(100% - 64px));
     margin: auto
 }
 
@@ -799,6 +799,18 @@
     height: auto;
     border-radius: 17px;
     box-shadow: 0 18px 38px #1a1d2425
+}
+
+/* Keep the animated robot visible beside the preview on medium desktop widths. */
+@media (min-width: 901px) and (max-width: 1200px) {
+    .chatbot-robot {
+        left: -36px;
+    }
+
+    .chat-preview-image {
+        right: -24px;
+        width: min(330px, 72%);
+    }
 }
 
 @media(max-width:560px) {
@@ -1870,3 +1882,4 @@
     }
 }
 @media(max-width:600px){.portal-card-featured{border:1px solid #f0e9ea;background:linear-gradient(100deg,#fff 12%,#fff8fa 100%);box-shadow:0 8px 19px #ed1c241d}.portal-card-featured:after{background:#ffe3e7}.portal-card-featured .portal-icon{background:linear-gradient(145deg,#fff,#ffe9eb);color:var(--red)}.portal-card-featured .portal-arrow{background:#ffe1e5;color:var(--red)}}
+@media(max-width:600px){.ai-hero{padding-top:100px}.ai-hero-copy>p{margin-bottom:17px}.ai-hero-visual{min-height:350px;margin-top:-24px}.hero-orb{top:0;right:50%;width:350px;height:320px}.chatbot-robot{left:-17px;top:86px;transform:scale(.7) rotate(-4deg);transform-origin:top left}.chat-preview-image{right:-4px;top:-4px;width:265px}}

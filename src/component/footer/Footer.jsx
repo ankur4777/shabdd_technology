@@ -24,6 +24,7 @@ function Footer() {
                     <Link to="services/meta-ads">Meta Ads</Link>
                     <Link to="services/graphic-designing">Graphic Designing</Link>
                     <Link to="services/youtube-ads">YouTube Ads</Link>
+                    <Link to="/ai-chatbot">AI Chatbot</Link>
                 </div>
 
                 <div className="footer-column">
