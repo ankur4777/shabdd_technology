@@ -1883,3 +1883,5 @@
 }
 @media(max-width:600px){.portal-card-featured{border:1px solid #f0e9ea;background:linear-gradient(100deg,#fff 12%,#fff8fa 100%);box-shadow:0 8px 19px #ed1c241d}.portal-card-featured:after{background:#ffe3e7}.portal-card-featured .portal-icon{background:linear-gradient(145deg,#fff,#ffe9eb);color:var(--red)}.portal-card-featured .portal-arrow{background:#ffe1e5;color:var(--red)}}
 @media(max-width:600px){.ai-hero{padding-top:100px}.ai-hero-copy>p{margin-bottom:17px}.ai-hero-visual{min-height:350px;margin-top:-24px}.hero-orb{top:0;right:50%;width:350px;height:320px}.chatbot-robot{left:-17px;top:86px;transform:scale(.7) rotate(-4deg);transform-origin:top left}.chat-preview-image{right:-4px;top:-4px;width:265px}}
+@media(max-width:600px){.ai-hero{padding-bottom:0}.ai-hero-visual{margin-bottom:-34px}.ai-benefits{position:relative;z-index:5;margin-top:0}}
+@media(max-width:600px){.ai-hero-visual{width:calc(100% + 36px);margin-left:-18px;margin-right:-18px;min-height:350px}.hero-orb{width:390px;height:330px;right:50%}.chatbot-robot{left:-18px;top:82px;transform:scale(.78) rotate(-4deg)}.chat-preview-image{right:-7px;top:-6px;width:285px;max-width:none}}
