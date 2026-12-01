@@ -11,8 +11,7 @@ const services = [
   { label: 'SEO', path: '/services/seo' },
   { label: 'META ADS', path: '/services/meta-ads' },
   { label: 'GRAPHIC DESIGNING', path: '/services/graphic-designing' },
-  { label: 'YOUTUBE ADS', path: '/services/youtube-ads' },
-  { label: "AI CHATBOT", path: "/ai-chatbot"}
+  { label: 'YOUTUBE ADS', path: '/services/youtube-ads' }
 ];
 
 function NavCenter({ isOpen = false, onNavigate }) {
@@ -75,6 +74,9 @@ function NavCenter({ isOpen = false, onNavigate }) {
               {service.label}
             </Link>
           ))}
+          <Link className="dropdown-link dropdown-link-ai" to="/ai-chatbot" onClick={handleNavigate}>
+            AI CHATBOT
+          </Link>
         </div>
       </div>
 
