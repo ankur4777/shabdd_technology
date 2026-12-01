@@ -11,26 +11,31 @@ const services = [
   { label: 'SEO', path: '/services/seo' },
   { label: 'META ADS', path: '/services/meta-ads' },
   { label: 'GRAPHIC DESIGNING', path: '/services/graphic-designing' },
-  { label: 'YOUTUBE ADS', path: '/services/youtube-ads' },
-  { label: "AI CHATBOT", path: "/ai-chatbot"}
+  { label: 'YOUTUBE ADS', path: '/services/youtube-ads' }
 ];
 
 function NavCenter({ isOpen = false, onNavigate }) {
   const { pathname } = useLocation();
+
   const [serviceOpen, setServiceOpen] = useState(false);
+  const [productOpen, setProductOpen] = useState(false);
 
   useEffect(() => {
     if (!isOpen) {
       setServiceOpen(false);
+      setProductOpen(false);
     }
   }, [isOpen]);
 
   useEffect(() => {
     setServiceOpen(false);
+    setProductOpen(false);
   }, [pathname]);
 
   const handleNavigate = (event) => {
     setServiceOpen(false);
+    setProductOpen(false);
+
     event?.currentTarget?.blur();
     document.activeElement?.blur();
     onNavigate?.();
@@ -44,7 +49,21 @@ function NavCenter({ isOpen = false, onNavigate }) {
 
   const openServicesOnDesktop = () => {
     if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+      setProductOpen(false);
       setServiceOpen(true);
+    }
+  };
+
+  const closeProductOnDesktop = () => {
+    if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+      setProductOpen(false);
+    }
+  };
+
+  const openProductOnDesktop = () => {
+    if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+      setServiceOpen(false);
+      setProductOpen(true);
     }
   };
 
@@ -62,7 +81,10 @@ function NavCenter({ isOpen = false, onNavigate }) {
           className="nav-link nav-dropdown-button"
           type="button"
           aria-expanded={serviceOpen}
-          onClick={() => setServiceOpen((open) => !open)}
+          onClick={() => {
+            setProductOpen(false);
+            setServiceOpen((open) => !open);
+          }}
         >
           SERVICES 
           <BiSolidDownArrow className="nav-dropdown-icon" />
@@ -75,6 +97,35 @@ function NavCenter({ isOpen = false, onNavigate }) {
               {service.label}
             </Link>
           ))}
+        </div>
+      </div>
+
+      <div
+        className={`nav-dropdown product-dropdown ${productOpen ? 'nav-dropdown-open' : ''}`}
+        onMouseEnter={openProductOnDesktop}
+        onMouseLeave={closeProductOnDesktop}
+      >
+        <button
+          className="nav-link nav-dropdown-button"
+          type="button"
+          aria-expanded={productOpen}
+          onClick={() => {
+            setServiceOpen(false);
+            setProductOpen((open) => !open);
+          }}
+        >
+          PRODUCT
+          <BiSolidDownArrow className="nav-dropdown-icon" />
+        </button>
+
+        <div className="dropdown-menu product-dropdown-menu">
+          <Link
+            className="dropdown-link product-dropdown-link"
+            to="/ai-chatbot"
+            onClick={handleNavigate}
+          >
+            AI CHATBOT
+          </Link>
         </div>
       </div>
 
