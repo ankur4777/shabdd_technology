@@ -2116,6 +2116,22 @@
     background: #c91017
 }
 
+.ai-demo-submit:disabled {
+    cursor: wait;
+    opacity: .7
+}
+
+.ai-demo-error {
+    grid-column: 1 / -1;
+    margin: 0;
+    padding: 11px 13px;
+    border: 1px solid #ffc7cb;
+    border-radius: 9px;
+    background: #fff0f1;
+    color: #b40e15;
+    font-size: 13px
+}
+
 .ai-demo-success {
     min-height: 280px;
     display: flex;
@@ -2186,6 +2202,7 @@
     }
 
     .ai-demo-form-wide,
+    .ai-demo-error,
     .ai-demo-submit {
         grid-column: 1
     }
