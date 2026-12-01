@@ -1,12 +1,13 @@
-import React from 'react';
+import React, { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import {
   ArrowRight, Bot, Check, ChevronRight, Code2, Headphones,
   LineChart, MessageCircle, Network, Palette, Settings2, ShieldCheck,
   ShoppingCart, GraduationCap, HeartPulse, Building2, UsersRound,
-  Truck, Landmark, Plane
+  Truck, Landmark, Plane, X
 } from 'lucide-react';
 import './AIChatbot.css';
+import AIChatbotForm from './AIChatbotForm';
 
 const features = [
   { icon: Bot, title: 'AI Chatbot', text: 'Instant, accurate answers to customer inquiries 24/7.' },
@@ -46,9 +47,31 @@ function ChatPreview() {
 }
 
 export default function AIChatbot() {
+  const [isDemoOpen, setIsDemoOpen] = useState(false);
+
+  useEffect(() => {
+    if (!isDemoOpen) return undefined;
+
+    const previousOverflow = document.body.style.overflow;
+    const closeOnEscape = (event) => {
+      if (event.key === 'Escape') setIsDemoOpen(false);
+    };
+
+    document.body.style.overflow = 'hidden';
+    window.addEventListener('keydown', closeOnEscape);
+
+    return () => {
+      document.body.style.overflow = previousOverflow;
+      window.removeEventListener('keydown', closeOnEscape);
+    };
+  }, [isDemoOpen]);
+
+  const openDemoForm = () => setIsDemoOpen(true);
+  const closeDemoForm = () => setIsDemoOpen(false);
+
   return <main className="ai-page">
     <section className="ai-hero ai-shell">
-      <div className="ai-hero-copy"><span className="ai-kicker">AI CHATBOT + LIVE CHAT</span><h1>Turn Customer<br />Questions into <em>Business Growth</em></h1><p>A powerful AI chatbot with real-time live chat to automate support, capture leads, and build stronger customer relationships.</p><div className="ai-actions"><a href="#demo" className="ai-primary">Book a Demo <ArrowRight size={18} /></a></div><div className="ai-checks"><span><Check /> 24/7 Support</span><span><Check /> Lead Generation</span><span><Check /> Easy Integration</span></div></div>
+      <div className="ai-hero-copy"><span className="ai-kicker">AI CHATBOT + LIVE CHAT</span><h1>Turn Customer<br />Questions into <em>Business Growth</em></h1><p>A powerful AI chatbot with real-time live chat to automate support, capture leads, and build stronger customer relationships.</p><div className="ai-actions"><button type="button" className="ai-primary" onClick={openDemoForm}>Book a Demo <ArrowRight size={18} /></button></div><div className="ai-checks"><span><Check /> 24/7 Support</span><span><Check /> Lead Generation</span><span><Check /> Easy Integration</span></div></div>
       <div className="ai-hero-visual"><div className="hero-orb" /><Robot /><ChatPreview /></div>
     </section>
     <section className="ai-benefits ai-shell"><span><Bot /><b>24/7</b><small>AI Assistance</small></span><span><Headphones /><b>Real-Time</b><small>Live Chat</small></span><span><Network /><b>Higher</b><small>Lead Conversion</small></span><span><LineChart /><b>Better</b><small>Customer Experience</small></span></section>
@@ -58,6 +81,15 @@ export default function AIChatbot() {
     <section className="ai-login-showcase"><div className="ai-shell login-showcase-inner"><div className="showcase-frame"><img src="/chatboat/admin-login-portal.png" alt="Shabdd AI Client Portal sign in screen" /></div><div className="showcase-copy"><span className="ai-kicker">SECURE CLIENT PORTAL</span><h2>Start every conversation from a <em>secure workspace.</em></h2><p>Give your clients a simple, professional login experience before they access their chatbot dashboard.</p><Link to="/contact" className="ai-primary">Create Your Workspace <ArrowRight size={18} /></Link></div></div></section>
     <section className="ai-process"><div className="ai-shell process-inner"><div><span className="ai-kicker">HOW IT WORKS</span><h2>Get Started in <em>3 Simple Steps</em></h2><div className="steps"><div><span><Settings2 /></span><b>1. Configure</b><p>Set up your chatbot, flows and business details.</p></div><ChevronRight className="step-arrow" /><div><span><Code2 /></span><b>2. Integrate</b><p>Add it to your website with a simple script.</p></div><ChevronRight className="step-arrow" /><div><span><MessageCircle /></span><b>3. Engage</b><p>Start helping customers, generating leads and growing your business.</p></div></div></div><img src="/chatboat/dashboardhd.webp" alt="Shabdd AI support dashboard" /></div></section>
     <section className="ai-section ai-shell industry-section"><span className="ai-kicker">BUILT FOR EVERY INDUSTRY</span><h2>Works for <em>Businesses of All Types</em></h2><div className="industry-grid">{industries.map(([Icon, label]) => <div key={label}><Icon /><span>{label}</span></div>)}</div></section>
-    <section id="demo" className="ai-cta"><div className="ai-shell"><h2>Ready to <em>Transform Your Customer Support?</em></h2><p>Automate, engage and grow with our AI Chatbot &amp; Live Chat solution.</p><Link to="/contact" className="ai-primary">Request a Free Demo <ArrowRight size={18} /></Link></div></section>
+    <section id="demo" className="ai-cta"><div className="ai-shell"><h2>Ready to <em>Transform Your Customer Support?</em></h2><p>Automate, engage and grow with our AI Chatbot &amp; Live Chat solution.</p><button type="button" className="ai-primary" onClick={openDemoForm}>Request a Free Demo <ArrowRight size={18} /></button></div></section>
+    {isDemoOpen && <div className="ai-demo-modal" role="dialog" aria-modal="true" aria-labelledby="ai-demo-title" onMouseDown={closeDemoForm}>
+      <div className="ai-demo-dialog" onMouseDown={(event) => event.stopPropagation()}>
+        <button type="button" className="ai-demo-close" onClick={closeDemoForm} aria-label="Close demo form"><X /></button>
+        <span className="ai-kicker">BOOK A FREE DEMO</span>
+        <h2 id="ai-demo-title">Tell us about <em>your company.</em></h2>
+        <p>Fill in your details and our team will connect with you.</p>
+        <AIChatbotForm onClose={closeDemoForm} />
+      </div>
+    </div>}
   </main>;
 }
