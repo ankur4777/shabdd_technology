@@ -74,9 +74,6 @@ function NavCenter({ isOpen = false, onNavigate }) {
               {service.label}
             </Link>
           ))}
-          <Link className="dropdown-link dropdown-link-ai" to="/ai-chatbot" onClick={handleNavigate}>
-            AI CHATBOT
-          </Link>
         </div>
       </div>
 

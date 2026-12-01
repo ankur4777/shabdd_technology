@@ -150,11 +150,6 @@
   transform: translateX(4px);
 }
 
-.dropdown-link-ai {
-  color: #ed1c24;
-  font-weight: 800;
-}
-
 @keyframes dropdownReveal {
   from {
     opacity: 0;
