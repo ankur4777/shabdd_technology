@@ -2210,3 +2210,28 @@
         height: 47px
     }
 }
+
+/* Keep the demo form typography clean and consistent with the rest of the UI. */
+.ai-demo-dialog,
+.ai-demo-dialog * {
+    font-family: Manrope, Arial, sans-serif !important;
+}
+
+.ai-demo-dialog {
+    font-weight: 400;
+}
+
+.ai-demo-dialog>h2 {
+    font-weight: 500 !important;
+}
+
+.ai-demo-dialog>p,
+.ai-demo-form label,
+.ai-demo-form input,
+.ai-demo-form label span small {
+    font-weight: 400;
+}
+
+.ai-demo-submit {
+    font-weight: 600;
+}
