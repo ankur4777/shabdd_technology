@@ -1,5 +1,4 @@
 import React, { useEffect, useState } from "react";
-import { Link } from "react-router-dom";
 import {
   ArrowRight,
   Bot,
@@ -321,9 +320,6 @@ export default function AIChatbot() {
               Give your clients a simple, professional login experience before
               they access their chatbot dashboard.
             </p>
-            <Link to="/contact" className="ai-primary">
-              Create Your Workspace <ArrowRight size={18} />
-            </Link>
           </div>
         </div>
       </section>
