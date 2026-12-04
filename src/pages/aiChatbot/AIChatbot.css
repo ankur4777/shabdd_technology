@@ -16,7 +16,7 @@
 
 .ai-hero {
     min-height: 690px;
-    padding: 150px 0 70px;
+    
     display: grid;
     grid-template-columns: 1fr 1fr;
     align-items: center;
@@ -52,14 +52,6 @@
 .ai-page em {
     font-style: normal;
     color: var(--red)
-}
-
-.ai-hero-copy>p {
-    max-width: 515px;
-    font-size: 18px;
-    line-height: 1.5;
-    color: #31343a;
-    margin: 0 0 25px
 }
 
 .ai-actions {
@@ -656,11 +648,6 @@
         text-align: center
     }
 
-    .ai-hero-copy>p {
-        margin-left: auto;
-        margin-right: auto
-    }
-
     .ai-actions,
     .ai-checks {
         justify-content: center
@@ -716,10 +703,6 @@
 
     .ai-hero h1 {
         font-size: 43px
-    }
-
-    .ai-hero-copy>p {
-        font-size: 16px
     }
 
     .ai-hero-visual {
@@ -1906,10 +1889,6 @@
 @media(max-width:600px) {
     .ai-hero {
         padding-top: 100px
-    }
-
-    .ai-hero-copy>p {
-        margin-bottom: 17px
     }
 
     .ai-hero-visual {

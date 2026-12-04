@@ -155,16 +155,11 @@ export default function AIChatbot() {
     <main className="ai-page">
       <section className="ai-hero ai-shell">
         <div className="ai-hero-copy">
-          <span className="ai-kicker">AI CHATBOT + LIVE CHAT</span>
           <h1>
             Turn Customer
             <br />
             Questions into <em>Business Growth</em>
           </h1>
-          <p>
-            A powerful AI chatbot with real-time live chat to automate support,
-            capture leads, and build stronger customer relationships.
-          </p>
           <div className="ai-actions">
             <button type="button" className="ai-primary" onClick={openDemoForm}>
               Book a Demo <ArrowRight size={18} />
