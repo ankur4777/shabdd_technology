@@ -1945,7 +1945,7 @@
         width: calc(100% + 50px);
         margin-left: -18px;
         margin-right: -18px;
-        min-height: 350px
+        min-height: 365px
     }
 
     .hero-orb {
@@ -1961,9 +1961,9 @@
     }
 
     .chat-preview-image {
-        right: -7px;
-        top: -6px;
-        width: 285px;
+        right: 8px;
+        top: 0;
+        width: 240px;
         max-width: none
     }
 }
