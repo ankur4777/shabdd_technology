@@ -15,7 +15,7 @@
 }
 
 .ai-hero {
-    min-height: 690px;
+    min-height: 610px;
     
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -111,7 +111,7 @@
 
 .ai-hero-visual {
     position: relative;
-    min-height: 510px;
+    min-height: 470px;
     display: flex;
     align-items: center;
     justify-content: center
@@ -777,8 +777,8 @@
     position: absolute;
     z-index: 3;
     right: 0;
-    top: 45px;
-    width: min(345px, 78%);
+    top: 30px;
+    width: min(320px, 74%);
     height: auto;
     border-radius: 17px;
     box-shadow: 0 18px 38px #1a1d2425
@@ -792,7 +792,7 @@
 
     .chat-preview-image {
         right: -24px;
-        width: min(330px, 72%);
+        width: min(305px, 70%);
     }
 }
 
