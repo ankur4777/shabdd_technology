@@ -126,6 +126,13 @@ function NavCenter({ isOpen = false, onNavigate }) {
           >
             AI CHATBOT
           </Link>
+          <Link
+            className="dropdown-link product-dropdown-link"
+            to="/lms"
+            onClick={handleNavigate}
+          >
+            LMS
+          </Link>
         </div>
       </div>
 

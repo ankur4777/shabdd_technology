@@ -18,7 +18,8 @@ const DestinationGallery = lazy(() => import('./component/gallery/DestinationGal
 const Gallery = lazy(() => import('./component/gallery/Gallery'));
 const PrivacyPolicy = lazy(() => import('./component/privacy/PrivacyPolicy'));
 const TermsOfService = lazy(() => import('./component/terms/TermsOfService'));
-const AIChatbot = lazy(() => import('./pages/Prduct/aiChatbot/AIChatbot'));
+const AIChatbot = lazy(() => import('./pages/Product/aiChatbot/AIChatbot'));
+const LMS = lazy(() => import('./pages/Product/LMS/LMS'));
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -54,6 +55,7 @@ function App() {
               <Route path="terms-of-service" element={<TermsOfService />} />
               <Route path="contact" element={<Contact />} />
               <Route path="ai-chatbot" element={<AIChatbot />} />
+              <Route path="lms" element={<LMS />} />
               <Route path="*" element={<NotFound />} />
             </Routes>
           </Suspense>
