@@ -199,6 +199,15 @@
     }
 }
 
+/* Compact desktop layout: keep the full navigation inside the bar before mobile mode. */
+@media (min-width: 901px) and (max-width: 1100px) {
+    .nav-main {
+        gap: 10px;
+        padding-left: 14px;
+        padding-right: 14px;
+    }
+}
+
 @media (max-width: 560px) {
     .full-width {
         padding: 12px 12px 0;
