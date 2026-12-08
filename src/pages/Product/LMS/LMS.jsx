@@ -8,11 +8,11 @@ import {
   GraduationCap,
   PlayCircle,
   School,
-  Send,
   Sparkles,
   UsersRound,
   Video,
 } from 'lucide-react';
+import { Link } from 'react-router-dom';
 import './LMS.css';
 
 const assetPath = '/mysls/landing/';
@@ -50,23 +50,20 @@ function LMS() {
     <main className="lms-page">
       <section className="lms-hero lms-container" aria-labelledby="lms-title">
         <div className="lms-hero__copy">
-          <p className="lms-eyebrow">
-            <span aria-hidden="true" /> Shabdd Learning Solution (MySLS)
-          </p>
           <h1 id="lms-title">
             A Complete
-            <br />
-            Education Ecosystem
-            <br />
+            <br className="lms-hero-break" />
+             Education Ecosystem
+            <br className="lms-hero-break" />
             for <em>Modern Learning</em>
           </h1>
           <p className="lms-hero__description">
             An all-in-one LMS platform for online learning, academic management, and a connected education experience for students, teachers, parents, and institutions.
           </p>
           <div className="lms-actions">
-            <a className="lms-button lms-button--primary" href="/contact">
+            <Link className="lms-button lms-button--primary" to="/contact">
               Book a Free Demo <ArrowRight size={17} />
-            </a>
+            </Link>
             <a className="lms-button lms-button--outline" href="https://shabddlearningsolution.com/" target="_blank" rel="noreferrer">
               Explore MySLS <ArrowRight size={17} />
             </a>
@@ -79,12 +76,10 @@ function LMS() {
         </div>
 
         <div className="lms-hero__visual">
-          <div className="lms-hero__blob lms-hero__blob--large" aria-hidden="true" />
-          <div className="lms-hero__blob lms-hero__blob--small" aria-hidden="true" />
-          <img className="lms-hero__image" src={`${assetPath}hero-students.webp`} alt="Two students learning together on a laptop" width="1200" height="675" fetchPriority="high" decoding="async" />
+          <img className="lms-hero__image" src={`${assetPath}hero-students.webp`} alt="Two students learning together on a laptop" width="1200" height="600" fetchPriority="high" decoding="async" />
           <div className="lms-live-preview">
             <img src={`${assetPath}live-teacher.webp`} alt="Teacher conducting a live online class" width="480" height="320" loading="lazy" decoding="async" />
-            <span className="lms-live-preview__label"><i /> Live class</span>
+            <span className="lms-live-preview__label"><i /> Live class preview</span>
           </div>
           <div className="lms-floating-checks">
             <CheckList items={['Attend Classes', 'Submit Assignments', 'Track Progress']} />
@@ -122,7 +117,6 @@ function LMS() {
       </section>
 
       <section className="lms-section lms-container" id="lms-features" aria-labelledby="lms-features-title">
-        <p className="lms-section__eyebrow">Powerful platform</p>
         <h2 id="lms-features-title">Powerful Platform <em>Features</em></h2>
         <p className="lms-section__intro">Essential tools to manage learning, teaching, and academic operations efficiently.</p>
         <div className="lms-feature-grid">
@@ -136,7 +130,6 @@ function LMS() {
       </section>
 
       <section className="lms-section lms-section--audience lms-container" aria-labelledby="lms-audience-title">
-        <p className="lms-section__eyebrow">For the entire education community</p>
         <h2 id="lms-audience-title">Who Can Use <em>MySLS?</em></h2>
         <p className="lms-section__intro">A flexible platform designed for the entire education community.</p>
         <div className="lms-audience-grid">
@@ -152,25 +145,13 @@ function LMS() {
       <section
         className="lms-cta lms-container"
         aria-labelledby="lms-cta-title"
-        style={{ backgroundImage: 'url(/mysls/landing/image.png)' }}
       >
-        <img src={`${assetPath}cta-student.webp`} alt="Student carrying books and wearing headphones" width="640" height="520" loading="lazy" decoding="async" />
-        <div className="lms-cta__decoration" aria-hidden="true">
-          <span className="lms-cta__route" />
-          <Send className="lms-cta__plane" size={28} strokeWidth={1.5} />
-          <div className="lms-cta__orbit">
-            <span><BookOpen size={25} /></span>
-            <span><GraduationCap size={25} /></span>
-            <span><UsersRound size={25} /></span>
-            <School size={60} className="lms-cta__school" />
-          </div>
-        </div>
+        <img src={`${assetPath}cta-student.webp`} alt="Student carrying books and wearing headphones" width="640" height="360" loading="lazy" decoding="async" />
         <div className="lms-cta__copy">
-          <Sparkles size={25} aria-hidden="true" />
           <h2 id="lms-cta-title">Explore Shabdd Learning Solution <em>(MySLS)</em></h2>
           <p>Bring modern learning and smart academic management to your institution.</p>
           <div className="lms-actions">
-            <a className="lms-button lms-button--light" href="/contact">Book a Free Demo <ArrowRight size={17} /></a>
+            <Link className="lms-button lms-button--light" to="/contact">Book a Free Demo <ArrowRight size={17} /></Link>
             <a className="lms-button lms-button--ghost" href="https://shabddlearningsolution.com/" target="_blank" rel="noreferrer">Explore MySLS <ArrowRight size={17} /></a>
           </div>
         </div>
