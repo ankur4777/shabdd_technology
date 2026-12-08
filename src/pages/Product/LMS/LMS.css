@@ -472,11 +472,6 @@
     color: #ffe6e5 !important
 }
 
-.lms-button--light {
-    color: #111827;
-    background: #fff
-}
-
 .lms-button--ghost {
     color: #fff;
     border: 1px solid #fff;
@@ -679,13 +674,13 @@
 
 /* Compact horizontal LMS CTA banner */
 .lms-cta {
-    min-height: 180px;
-    height: 180px;
+
+    
     display: flex;
     align-items: center;
     gap: 28px;
     margin-bottom: 40px;
-    padding: 0 35px 0 0;
+    padding:20px;
     overflow: hidden;
     border-radius: 30px;
     background-color: #a30a17;
@@ -743,7 +738,7 @@
 .lms-cta__copy {
     flex: 1;
     max-width: none;
-    margin-left: 28%;
+    margin-left: 5%;
     position: relative;
     z-index: 2;
 }
@@ -841,13 +836,7 @@
 }
 
 .lms-cta h2::after {
-    content: "";
-    display: block;
-    width: 58px;
-    height: 3px;
-    margin-top: 12px;
-    border-radius: 999px;
-    background: #ffd6c4;
+    display: none;
 }
 
 .lms-cta h2 > em {
@@ -861,8 +850,7 @@
 }
 
 .lms-cta .lms-actions {
-    display: flex;
-    gap: 18px;
+    display: none;
 }
 
 .lms-cta .lms-button {
@@ -1063,4 +1051,9 @@
     .lms-cta p {
         font-size: 11px;
     }
+}
+
+/* CTA buttons removed */
+.lms-cta .lms-actions {
+    display: none !important;
 }
